@@ -1,7 +1,7 @@
 # IAShogenov
 # Random Task Generator
 
-**Автор:** [Ваше Имя Фамилия]  
+**Автор:** Аслан Шогенов  
 **Язык программирования:** Python 3.x  
 **Библиотека для GUI:** Tkinter  
 **Формат хранения данных:** JSON  
@@ -36,7 +36,7 @@ Random Task Generator — это простое графическое прил�
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone <ссылка_на_ваш_репозиторий>
+   git clone https://github.com/zolsvetl17-lab/IAShogenov.git
    cd RandomTaskGenerator
 2. Запустите приложение:
    ```bash
